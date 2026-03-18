@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Træning App</title>
+  <link rel="stylesheet" href="forside.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <h1>Hej Alexander 👋</h1>
+          <div class="streak">
+            <span class="fire">🔥</span>
+            <span id="streak">0</span>
+            <span>dage</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="subtitle">Klar på dagens træning?</p>
+    </header>
+
+    <section class="week-section">
+      <div class="section-title-row">
+        <h2>Din uge</h2>
+        <span class="section-caption">Hold streaken kørende</span>
+      </div>
+
+      <div class="week" id="week"></div>
+    </section>
+
+    <main class="main-content">
+      <button id="startBtn" class="start-btn">Start Træning</button>
+    </main>
+
+    <nav class="bottom-nav">
+      <a href="forside.html" class="active">🏠</a>
+      <a href="training.html">💪</a>
+      <a href="historik.html">📊</a>
+    </nav>
+  </div>
+
+  <script type="module" src="forside.js"></script>
+</body>
+</html>

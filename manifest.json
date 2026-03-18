@@ -1,0 +1,20 @@
+{
+    "name": "Træningsside",
+    "short_name": "Træning",
+    "start_url": "forside.html",
+    "display": "standalone",
+    "background_color": "#020617",
+    "theme_color": "#020617",
+    "icons": [
+      {
+        "src": "training.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "training.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  }

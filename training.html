@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Træning</title>
+
+  <link rel="stylesheet" href="training.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header>
+    <div class="top">
+      <h2 id="dayTitle"></h2>
+      <span id="progress">1 / 4</span>
+    </div>
+
+    <div class="progress-bar">
+      <div id="progressFill"></div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <div id="exerciseBox">
+      <h1 id="exerciseName"></h1>
+
+      <div id="setsContainer"></div>
+
+      <button id="nextBtn">Næste</button>
+    </div>
+
+    <!-- DONE SCREEN -->
+    <div id="doneScreen" class="hidden">
+      <h1>🔥 GODT ARBEJDE!</h1>
+      <p>Du gennemførte dagens træning 💪</p>
+
+      <button onclick="window.location.href='forside.html'">
+        Tilbage
+      </button>
+    </div>
+
+  </main>
+
+</div>
+
+<script type="module" src="training.js"></script>
+</body>
+</html>

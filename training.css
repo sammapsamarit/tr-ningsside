@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: white;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .app {
+    width: 100%;
+    max-width: 430px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+  }
+  
+  /* HEADER */
+  header {
+    margin-top: 20px;
+  }
+  
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  h2 {
+    opacity: 0.7;
+  }
+  
+  #progress {
+    opacity: 0.5;
+  }
+  
+  /* PROGRESS BAR */
+  .progress-bar {
+    width: 100%;
+    height: 6px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+  }
+  
+  #progressFill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(135deg, #22c55e, #4ade80);
+    transition: width 0.3s ease;
+  }
+  
+  /* MAIN */
+  main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* EXERCISE */
+  #exerciseBox {
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 0.3s ease;
+  }
+  
+  h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+  }
+  
+  /* SET INPUT */
+  #setsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  
+  input {
+    padding: 18px;
+    border-radius: 18px;
+    border: none;
+    font-size: 16px;
+    text-align: center;
+    background: rgba(255,255,255,0.05);
+    color: white;
+  }
+  
+  /* BUTTON */
+  button {
+    width: 100%;
+    padding: 18px;
+    border-radius: 20px;
+    border: none;
+    background: linear-gradient(135deg, #22c55e, #4ade80);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  /* DONE */
+  #doneScreen {
+    text-align: center;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  /* ANIMATION */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px);}
+    to { opacity: 1; transform: translateY(0);}
+  }

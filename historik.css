@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+    background: linear-gradient(180deg, #020617, #0f172a);
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+  }
+  
+  /* APP CONTAINER */
+  .app {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    padding: 25px 20px 110px;
+  }
+  
+  /* HEADER */
+  header h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 700;
+  }
+  
+  header p {
+    margin-top: 5px;
+    font-size: 14px;
+    opacity: 0.6;
+  }
+  
+  /* LIST */
+  main {
+    margin-top: 20px;
+  }
+  
+  /* CARD */
+  .card {
+    background: rgba(255,255,255,0.04);
+    border-radius: 18px;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: all 0.2s ease;
+    cursor: pointer;
+  }
+  
+  .card:hover {
+    transform: translateY(-2px);
+    background: rgba(255,255,255,0.06);
+  }
+  
+  .card strong {
+    font-size: 15px;
+    display: block;
+  }
+  
+  .card .type {
+    margin-top: 4px;
+    font-size: 13px;
+    opacity: 0.6;
+  }
+  
+  /* 🔥 MODAL (FIXED) */
+  .modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  
+    z-index: 9999; /* 🔥 LIGGER OVER MENU */
+  }
+  
+  .modal.hidden {
+    display: none;
+  }
+  
+  .modal-content {
+    width: 100%;
+    max-width: 430px;
+    background: #020617;
+    border-radius: 25px 25px 0 0;
+    padding: 20px 20px 40px;
+  
+    animation: slideUp 0.25s ease;
+  }
+  
+  /* TITLE */
+  .modal-content h2 {
+    margin: 0 0 15px;
+  }
+  
+  /* EXERCISES */
+  .exercise {
+    background: rgba(255,255,255,0.04);
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+  }
+  
+  .exercise strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+  }
+  
+  /* BUTTON */
+  .modal-content button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 14px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(135deg, #22c55e, #4ade80);
+    color: white;
+    font-weight: bold;
+  }
+  
+  /* 🔥 NAV (ENS PÅ ALLE SIDER) */
+  nav {
+    position: fixed;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 30px);
+    max-width: 400px;
+  
+    display: flex;
+    justify-content: space-around;
+    padding: 12px;
+  
+    border-radius: 20px;
+  
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+  
+    z-index: 10; /* 🔥 UNDER MODAL */
+  }
+  
+  nav a {
+    font-size: 20px;
+    opacity: 0.4;
+    text-decoration: none;
+  }
+  
+  nav a.active {
+    opacity: 1;
+  }
+  
+  /* ANIMATION */
+  @keyframes slideUp {
+    from {
+      transform: translateY(100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }

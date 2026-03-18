@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Historik</title>
+
+  <link rel="stylesheet" href="historik.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>📊 Historik</h1>
+    <p>Dine træninger</p>
+  </header>
+
+  <main id="historyList"></main>
+
+  <!-- 🔥 MODAL -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+
+      <button onclick="closeModal()">Luk</button>
+    </div>
+  </div>
+
+  <nav>
+    <a href="forside.html">🏠</a>
+    <a href="training.html">💪</a>
+    <a href="historik.html" class="active">📊</a>
+  </nav>
+
+</div>
+
+<script type="module" src="historik.js"></script>
+</body>
+</html>
